@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GitHub Documentation Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>GitHub Documentation Converter</h1>
+    <p class="sub">Convert any GitHub repo into documentation.</p>
+
+    <div class="card">
+
+      <label>GitHub Repository URL</label>
+      <input type="text" id="repoInput" placeholder="https://github.com/user/repo">
+
+      <label>Select Output Format</label>
+
+      <!-- Custom Dropdown -->
+      <div class="dropdown" onclick="toggleDropdown()">
+        <div class="dropdown-selected" id="selectedFormat">PDF</div>
+        <div class="dropdown-options hidden" id="dropdownList">
+          <div onclick="selectOption('PDF','pdf')">PDF</div>
+          <div onclick="selectOption('DOCX','docx')">DOCX (Word)</div>
+          <div onclick="selectOption('Markdown','md')">Markdown (.md)</div>
+          <div onclick="selectOption('HTML Docs','html')">HTML Docs</div>
+          <div onclick="selectOption('README.md','readme')">README.md</div>
+          <div onclick="selectOption('Text Summary','txt')">Text Summary (.txt)</div>
+          <div onclick="selectOption('ZIP Package','zip')">ZIP Package</div>
+          <div onclick="selectOption('API Documentation','api')">API Documentation</div>
+        </div>
+      </div>
+      <input type="hidden" id="formatSelect" value="pdf">
+
+      <button onclick="generateDocs()">Generate</button>
+    </div>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      Generating documentation... Please wait.
+    </div>
+
+    <div id="result" class="result hidden">
+      <h3>Documentation Ready</h3>
+      <p id="fileName"></p>
+      <button id="downloadBtn">Download</button>
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
