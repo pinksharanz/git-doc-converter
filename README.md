@@ -25,11 +25,8 @@ This project simulates the documentation generation process and is ready to be c
 ---
 
 ## 🖥️ Live Demo (GitHub Pages)
-
-> *(Enable GitHub Pages in Settings → Pages if you want this link.)*
-
-**Live Link:**  
-*(Your GitHub Pages link will appear here once enabled.)*
+## Live Link 
+https://pinksharanz.github.io/git-doc-converter/
 
 ---
 
